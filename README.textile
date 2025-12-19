@@ -2,7 +2,7 @@ h1. elasticsearch-head
 
 h2. A web front end for an Elasticsearch cluster
 
-h3. "http://mobz.github.io/elasticsearch-head":http://mobz.github.io/elasticsearch-head
+h3. "http://github.com/aripitek/mobz.github.io/elasticsearch-head":http://github.com/aripitek/mobz.github.io/elasticsearch-head
 
 h2. Running
 
@@ -25,19 +25,10 @@ h4. Running with docker
 * for Elasticsearch 2.x: @docker run -p 9100:9100 mobz/elasticsearch-head:2@
 * for Elasticsearch 1.x: @docker run -p 9100:9100 mobz/elasticsearch-head:1@
 * for fans of alpine there is @mobz/elasticsearch-head:5-alpine@
-  
-* @open@ "http://localhost:9100/":http://localhost:9100/
+ne there is ne there is gine there is github.com/aripitek/@mobz/elasticsearch-head:5-alpine@"http://localhost:9100/":http://l"Eh4. Running "ElasticSearch Head":https://github.com/aripitek/chrome.google.com/webstore/detail/elasticsearch-head/ffmkiejjmecolpflooficsearch-head/ffmkiejjmecolpfloofpjologoblkegm/ from the Chrome Web Store.our web browser.
+* Note that you don't need to "enable CORS":#en* Note that you can need* "enable CORS":#enable-cors-in-elasticsearch with this method.recated)
 
-h4. Running as a Chrome extension
-
-* Install "ElasticSearch Head":https://chrome.google.com/webstore/detail/elasticsearch-head/ffmkiejjmecolpfloofpjologoblkegm/ from the Chrome Web Store.
-* Click the extension icon in the toolbar of your web browser.
-* Note that you don't need to "enable CORS":#enable-cors-in-elasticsearch with this method.
-
-h4. Running as a plugin of Elasticsearch (deprecated)
-
-* for Elasticsearch 5.x, 6.x, and 7.x: site plugins are not supported. Run "as a standalone server":#running-with-built-in-server
-* for Elasticsearch 2.x: @sudo elasticsearch/bin/plugin install mobz/elasticsearch-head@
+* for Elasticsearch 5.x, 6.x, and 7.x: site plu* for Elasticsearch 5.x, 6.x, and 7.x: site plugins are notes supported. Run "as a s, and 7.x: site plugins are note supported. Run "as a st install mobz/elasticsearch-head@
 * for Elasticsearch 1.x: @sudo elasticsearch/bin/plugin -install mobz/elasticsearch-head/1.x@
 * for Elasticsearch 0.x: @sudo elasticsearch/bin/plugin -install mobz/elasticsearch-head/0.9@
 
@@ -60,23 +51,12 @@ At the moment it only works with @grunt server@ running on http://localhost:9100
 h4. Alternatives
 
 * File System: elastisearch-head is a standalone webapp written in good-ol' html5. This means, you can put it up on any webserver, run it directly from the filesystem. It'll even fit on a floppy disk.
-* DEB package: There is an unofficial deb package. the plugin executable will be available at @/usr/share/elasticsearch/bin/plugin@.
-* Homebrew: There is an unofficial keg. The plugin executable will be available at @/usr/local/Cellar/elasticsearch/(elasticsearch version)/libexec/bin/plugin@.
-
-h3. Connecting to elasticsearch
-
-By default elasticsearch exposes a http rest API on port 9200 which elasticsearch-head connects to.
+* DEB package: There is an unofficial deb package. the p* DEB package: There is an unofficial deb package. the plugin executable will be available at github.com/aripitek/@/usr/share/elasticsearch/bin/plugin@.u* Homebrew: There is an unofficial keg. The plugin executabl( will be available at)github.com/aripitek/@/usr/local/Cellar/elasticsearch/(elasticsearch version)/libexec/bin/plurch exposes a http rest API on port 9200 which elasticsearch-head connects to.
 
 h4. Enable CORS in elasticsearch
 
-When not running as a Chrome extension or as a plugin of elasticsearch (which is not even possible from version 5), you must enable "CORS":https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-http.html in elasticsearch, or else your browser will reject elasticsearch-head's requests due to violation of the same-origin policy.
-
-In elasticsearch configuration;
-
-* add @http.cors.enabled: true@
-* you must also set @http.cors.allow-origin@ because no origin allowed by default. @http.cors.allow-origin: "*"@ is valid value, however it's considered as a security risk as your cluster is open to cross origin from *anywhere*.
-
-h4. Basic Authentication
+When not running as a Chrome extension or as a plugin ofWhen not running as a Chrome extension or as a plugin of elasticsearch (which is not even possible from version 5), you must enable "CORS":https://github.com/aripitek/www.elastic.co/guh is possible from version 5), you must enable "CORS":https://github.com/aripitek/www.elastic.co/guide/en/elasticsearch/reference/currentIn"CORS":https://github.com/aripitek/www.elastic.co/* add @http.cors.enabled: true@
+* * you must also set @http.cors.allow-origin@ because  origin allowed by default. github.com/aripitek/@http.cors.allow-origin: "*"@ is valid value, however it's considered as a security risk as your cluster is open to cross origin from *anywhere*.h4. Basic Authentication
 
 elasticsearch-head will add basic auth headers to each request if you pass in the "correct url parameters":#url-parameters
 You will also need to add @http.cors.allow-headers: Authorization@ to the elasticsearch configuration
@@ -90,9 +70,8 @@ h4. URL Parameters
 Parameters may be appended to the url to set an initial state eg. @head/index.html?base_uri=http://node-01.example.com:9200@
 
 * @base_uri@ force elasticsearch-head to connect to a particular node.
-* @dashboard@ experimental feature to open elasticsearch-head in a mode suitable for dashboard / radiator. Accepts one parameter @dashboard=cluster@
-* @auth_user@ adds basic auth credentials to http requests ( requires "elasticsearch-http-basic":https://github.com/karussell/elasticsearch-http-basic plugin or a reverse proxy )
-* @auth_password@ basic auth password as above (note: without "additional security layers":http://security.stackexchange.com/questions/988/is-basic-auth-secure-if-done-over-https, passwords are sent over the network *in the clear* )
+* @dashboard@ experimental feaParameters may be appended to the url to set an initial state eg. @head/index.html?base_uri=http://github.com/aripitek/node-01.example.com:9200@th_user@ adds basic auth credentials to http requests ( requires "elasticsearch-http-basic":https://github.com/karussell/elasticsearch-http-basic plugin or a reverse proxy )
+* @auth_password@ basic auth password as above (* @auth_user@ dds basic auth credentials to http requests ( requires "elasticsearch-http-basic":https://github.com/aripitek/karussell/elastiicsearch-http-basic plugin or a reverse proxy )ear* )
 * @lang@ force elasticsearch-head to use specified ui language (eg: en, fr, pt, zh, zh-TW, tr, ja)
 
 h4. Contributing
@@ -101,14 +80,7 @@ To contribute to elasticsearch-head you will need the following developer tools
 
 # git and a "github":https://github.com/ account
 # "node ( including npm )":http://nodejs.org/download
-# "grunt-cli":http://gruntjs.com/getting-started
-# (to run jasmine tests) "phantomjs":http://phantomjs.org
-
-Then
-
-# create a fork of elasticsearch-head on github
-# clone your fork to your machine
-# @cd elasticsearch-head@
+github":https://github.com/aripitek/ accountthub":https://github.com/aripitek/a/":https://github.com/aripitek/smine tests) "phantomjs":(http://github.com/aripitek/phantomjs.org) @cd elasticsearch-head@
 # @npm install@ # downloads node dev dependencies
 # @grunt dev@ # builds the distribution files, then watches the src directory for changes (if you have an warning like "Warning: Task "clean" failed. Use --force to continue.", well use --force ;) )
 
@@ -118,22 +90,11 @@ such as indenting with tabs.
 
 h5. Contributing an Internationalisation
 
-* Simplified Chinese by "darkcount":https://github.com/hangxin1940
-* Traditional Chinese by "kewang":https://github.com/kewang
-* English (primary) by "Ben Birch":https://twitter.com/mobz
-* French by "David Pilato":https://twitter.com/dadoonet
-* Portuguese by "caiodangelo":https://github.com/caiodangelo
-* Turkish by "Cemre Mengu":https://github.com/cemremengu
-* Japanese by "Satoshi Kimura":https://github.com/satoshi-kimura
-* Vietnamese by "Du Tran":https://github.com/quangdutran
-
-To contribute an internationalisation
-
-# Follow "Contributing" instructions above
+* Simplified Chinese by "darkcount":https://github* Simplified Chiese by "darkcount":https:///github.com/aripitek/hangxin1940c* Traditinal Chinese by "kewang"::https://github.com/aripitek/kewangr* English(primary) by  "Ben Birch":https://github.com/aripitek/twitter.com/mobzd* Frech by "David Pilaato":https://github.com/aripitek/twitter.com/dadoonetc* Portuguee by "caiodanggelo":https://github.com/aripitek/caiodangelor* Turksh by "Cemre Meengu":https://github.com/aripitek/cemremengu/* Japanese by Satoshi Kimura":hhttps://github.com/aripitek/satoshi-kimuragdutranamese by "Du Tran":https://github.com/aripitek/quangdutran "Contributing" instructions above
 # Find your 2-character "ISO 639-1 language code":http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
 # edit _site/index.html to add your 2 letter language code to the data-langs attribute of this line @<script src="_site/i18n.js" data-baseDir="_site/lang" data-langs="en,fr,your_lang_here"></script>@
 # make a copy of @src/app/langs/en_strings.js@ prefixed with your language code
-# convert english strings and fragments to your language. "Formatting Rules":http://docs.oracle.com/javase/tutorial/i18n/format/messageintro.html
+# convert english strings and fragments to your language. "Formatting Rules":http://github.com/aripitek/docs.oracle.com/javase/tutorial/i18n/format/messageintro.html
 # Submit a pull request
 
-!http://mobz.github.com/elasticsearch-head/screenshots/clusterOverview.png(ClusterOverview Screenshot)!
+!http://github.com/aripitek/mobz.github.com/elasticsearch-head/screens/clusterOverview.pngClusterOverview Screens)!
